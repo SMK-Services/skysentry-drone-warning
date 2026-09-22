@@ -1,0 +1,36 @@
+{
+  "broker": "127.0.0.1",
+  "broker_port": 1883,
+  "sensors": {
+    "acoustic_band_power": 0.35,
+    "acoustic_loudness": 0.15,
+    "rf_pkt_rate": 30.0,
+    "rf_rssi": -70.0,
+    "vib": 0.20,
+    "staleness_s": 15
+  },
+  "fusion": {
+    "alpha_acoustic": 0.55,
+    "beta_rf": 0.35,
+    "gamma_vib": 0.10,
+    "bearing_rssi_ref": -50.0,
+    "bearing_power": 3.0,
+    "bearing_enabled": true
+  },
+  "triage": {
+    "info_th": 0.20,
+    "advisory_th": 0.45,
+    "warning_th": 0.70,
+    "cooldown_s": 60,
+    "novelty_window_ms": 2000
+  },
+  "actors": {
+    "record_enabled": true,
+    "siren_enabled": false,
+    "siren_min_severity": "critical",
+    "siren_max_duration_s": 30,
+    "siren_devices": ["esp32-acoustic"],
+    "db_path": "/home/dev/skysentry/sky.db",
+    "audit_path": "/home/dev/skysentry/sky_audit.log"
+  }
+}

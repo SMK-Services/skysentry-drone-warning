@@ -1,0 +1,5 @@
+# SKYSENTRY acoustic node - ESP32 (WROOM devkit).
+# Reused provisioning from the wireless-tsn-configurator project (shared/).
+CONFIG_IDF_TARGET="esp32"
+CONFIG_COMPILER_OPTIMIZATION_PERF=y
+# SDK-style overrides

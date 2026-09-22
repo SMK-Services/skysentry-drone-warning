@@ -1,0 +1,53 @@
+# SKYSENTRY - ignore build artifacts, secrets, and local state
+
+# C / CMake / ESP-IDF
+/build/
+/build_*/
+build/
+*.o
+*.a
+*.elf
+*.map
+sdkconfig
+sdkconfig.old
+dependencies.lock
+managed_components/
+dependencies.lock
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
+.ruff_cache/
+.pytest_cache/
+
+# Local runtime state (DBs, logs, recordings, models)
+/data/
+*.db
+*.sqlite
+*.log
+/clips/
+/models/
+/thumbs/
+
+# Node
+node_modules/
+dist/
+webgui/node_modules/
+webgui/dist/
+webgui/stdout.txt
+webgui/stderr.txt
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Secrets - never commit credentials or keys
+*.pem
+*.key
+.env
+/etc/

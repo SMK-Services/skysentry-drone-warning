@@ -1,0 +1,16 @@
+[Unit]
+Description=SKYSENTRY fusion/triage core
+After=network-online.target mosquitto.service
+Wants=network-online.target
+
+[Service]
+Type=simple
+EnvironmentFile=/etc/skysentry/env
+ExecStart=/usr/local/bin/skysentry /etc/skysentry/skysentry.json
+Restart=on-failure
+RestartSec=5
+User=dev
+Group=dev
+
+[Install]
+WantedBy=multi-user.target
