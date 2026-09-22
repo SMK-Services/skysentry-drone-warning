@@ -28,9 +28,14 @@ venv/
 *.db
 *.sqlite
 *.log
+*.out
+*.err
 /clips/
 /models/
 /thumbs/
+
+# gh CLI captures - never commit these
+gh*.txt
 
 # Node
 node_modules/
